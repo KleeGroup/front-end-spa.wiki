@@ -1,11 +1,11 @@
 # Installation
 ## Getting started
-- Install [Sublime Text]()
+- Install [Git Bash](http://git-scm.com/downloads)
+- Install [Sublime Text](http://www.sublimetext.com/2)
 - Install [node js](http://nodejs.org/)
-- Install [brunch](http://brunch.io/)
-- Install bower npm install -g bower
-- Install dependencies of bower : `bower install
-- Install brunch `npm install -g brunch
+- Install [brunch](http://brunch.io/)```npm install -g brunch```
+- Install [bower](http://bower.io/) ```npm install -g bower```
+- Install [mocha](http://visionmedia.github.io/mocha/)
 - Install node dependencies npm install
 - Build the project with brunch b or brunch w.
 - Launch the server and build brunch w --server
