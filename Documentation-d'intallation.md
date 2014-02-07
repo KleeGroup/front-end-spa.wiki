@@ -1,6 +1,7 @@
 # Installation
 ## Getting started
-- Install [node js](http:// and npm
+- Install [Sublime Text]()
+- Install [node js](http://nodejs.org/)
 - Install [brunch](http://brunch.io/)
 - Install bower npm install -g bower
 - Install dependencies of bower : `bower install
