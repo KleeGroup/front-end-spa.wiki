@@ -1,6 +1,7 @@
 # Installation
 ## Getting started
-- Install node js and npm
+- Install [node js](http:// and npm
+- Install [brunch](http://brunch.io/)
 - Install bower npm install -g bower
 - Install dependencies of bower : `bower install
 - Install brunch `npm install -g brunch
