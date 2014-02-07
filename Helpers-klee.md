@@ -30,4 +30,18 @@ module.exports = Backbone.Model.extend({
   <input name="inputName" data-name="id"/>
 </form>
 ```
-
+### Usage
+Require the helper when you need it:
+```
+var formHelper = require('../lib/form_helper');
+```
+In the view code, treating the sumbit event or a button event:
+```
+//
+var data = {
+  inputs: $('input', this.$el),
+  options: $('option:selected', this.$el)
+};
+formHelper.formModelBinder(data, this.model);
+//The model gets the property id fill by the form.
+```
