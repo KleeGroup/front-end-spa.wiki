@@ -3,6 +3,7 @@
 - Install [Git Bash](http://git-scm.com/downloads)
 - Install [Sublime Text](http://www.sublimetext.com/2)
 - Install [node js](http://nodejs.org/)
+- Install [Python](http://www.python.org/download/releases/2.7.6/) and add it into the PATH.
 - Install [brunch](http://brunch.io/)```npm install -g brunch```
 - Install [bower](http://bower.io/) ```npm install -g bower```
 - Install [mocha](http://visionmedia.github.io/mocha/)
