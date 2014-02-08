@@ -1,5 +1,5 @@
 # View helper
-The view helper is use in handlebars pages.
+The view helper is use in handlebars pages. It uses [handlebars](http://handlebars.com). 
 Its purpose is to add coherence and simplicity across the whole application. 
 With helpers you can quickly write a template when it's behavior is standard. 
 
