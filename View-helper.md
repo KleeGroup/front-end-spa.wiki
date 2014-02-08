@@ -5,3 +5,7 @@ With helpers you can quickly write a template when it's behavior is standard.
 
 ## input_for
 With input for you can easily write an input inside a form see the full documentation [here](http://pierr.github.io)
+
+## t
+The t helpers stands for translation, you have to pass the translation key to the helper in order be able to display the translated word. 
+`{{t "application.name"}}`
