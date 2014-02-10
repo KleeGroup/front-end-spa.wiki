@@ -1,6 +1,12 @@
 Welcome to the front-end-spa wiki!
+
 ## Installation
 - Installation detailed in the wiki: [here](https://github.com/dtklee/front-end-spa/wiki/Documentation-d'intallation)
+
+## First steps
+- Understand [application structure](https://github.com/dtklee/front-end-spa/wiki/application-structure)
+- How to write your [first page](https://github.com/dtklee/front-end-spa/wiki/first-page)
+- What does [brunch]
 
 ## Klee helpers
 We have built customs helpers in order to be able to use efficiently Backbone and add conventions on top of it.
