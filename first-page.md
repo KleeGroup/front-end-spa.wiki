@@ -49,6 +49,9 @@ Here our data would be :
 ```
 ### Create a template
 A template has a *.hbs* extension.
+```HandleBars
+<p> Mr {{firstName}}  {{lastName}} has the following email: {{email}}.</p>
+```
 ## View
 
 ### Define the view
