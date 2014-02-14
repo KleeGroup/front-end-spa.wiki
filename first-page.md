@@ -68,8 +68,8 @@ var template = require('./template/contact');
 var ContactView = Backbone.View.extend({
   template: template,
   render: function renderContactView(){
-    
-    return this.$el;
+    this.$el.html(this.template(this.model.toJSON()));
+    return this;
   }
 });
 ``` 
