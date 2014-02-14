@@ -62,6 +62,7 @@ Which will display:
 ### Define the view
 A **view** has to extend an existing view or a default Backbone view. The model is not "linked" to the view it has to be pass to the view when instaciated.
 ```JavaScript
+var template = require('./template/contact'); //We load the template which has been defined in the template part. This template is compiled as a javascript function.
 var ContactView = Backbone.View.extend({
 });
 ``` 
