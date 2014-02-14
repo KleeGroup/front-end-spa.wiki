@@ -40,7 +40,7 @@ console.log(contact.get('firstName'), contact.get('address')); //Display: Robert
 A template is written in a template language. This template consume data which are pass to it by th view.  The data which are passed to the template are _json_.
  Usally, the data passed to the template are a json representation of the model. 
 Here our data would be : 
-```
+```JSON
 {
   "firstName": "Robert",
   "lastName": "Dupont",
