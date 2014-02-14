@@ -35,5 +35,13 @@ console.log(contact.name()); // Display: Robert Dupont
 //Update the firstName and set its address (a new field)
 contact.set({firstName: "Roberto", address: "12 rue des fleurs 75000 Paris"});
 console.log(contact.get('firstName'), contact.get('address')); //Display: Roberto, 12 rue des fleurs 75000 Paris
-
 ```
+
+## View
+
+### Define the view
+A **view** has to extend an existing view or a default Backbone view. The model is not "linked" to the view it has to be pass to the view when instaciated.
+```JavaScript
+var ContactView = Backbone.View.extend({
+});
+``` 
