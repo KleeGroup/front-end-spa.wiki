@@ -53,6 +53,10 @@ As an example: `{{firstName}}`.
 ```html
 <p> Mr {{firstName}}  {{lastName}} has the following email: {{email}}.</p>
 ```
+Which will display:
+```html
+<p> Mr Robert  Dupont has the following email: robert@dupont.com.</p>
+```
 ## View
 
 ### Define the view
