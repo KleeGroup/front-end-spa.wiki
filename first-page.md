@@ -53,11 +53,11 @@ As an example: `{{firstName}}`.
 ```html
 <p> Mr {{firstName}}  {{lastName}} has the following email: {{email}}.</p>
 ```
-Which will display:
+A template will be _compiled_ as a JavaScript function by the [brunch](http://brunch.io/) tool.
+Il will be use as follows: `templateFunction(jsonData);` and it will display:
 ```html
 <p> Mr Robert  Dupont has the following email: robert@dupont.com.</p>
 ```
-A template will be _compiled_ as a JavaScript function by the [brunch](http://brunch.io/) tool.
 ## View
 
 ### Define the view
