@@ -68,7 +68,9 @@ var template = require('./template/contact');
 var ContactView = Backbone.View.extend({
   template: template,
   render: function renderContactView(){
-    this.$el.html(this.template(this.model.toJSON()));
+    this.$el.html(this.template(this.model.toJSON())); 
+    // The model will be pass to the view in the next part.
+    // Here we inject the json into the template function associated to the template.
     return this;
   }
 });
