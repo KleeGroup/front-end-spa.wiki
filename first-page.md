@@ -18,6 +18,9 @@ var ContactModel = Backbone.Model.extend({
     firstName: undefined,
     lastName: undefined,
     email: undefined
+  },
+  name: function displayFirstNameLastName(){
+    return this.get('firstName') + ' ' + this.get('lastName');
   }
 });
 ```
