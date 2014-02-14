@@ -36,7 +36,19 @@ console.log(contact.name()); // Display: Robert Dupont
 contact.set({firstName: "Roberto", address: "12 rue des fleurs 75000 Paris"});
 console.log(contact.get('firstName'), contact.get('address')); //Display: Roberto, 12 rue des fleurs 75000 Paris
 ```
-
+## Template
+A template is written in a template language. This template consume data which are pass to it by th view.  The data which are passed to the template are _json_.
+ Usally, the data passed to the template are a json representation of the model. 
+Here our data would be : 
+```
+{
+  "firstName": "Robert",
+  "lastName": "Dupont",
+  "email" : "robert@dupont.com"
+}
+```
+### Create a template
+A template has a *.hbs* extension.
 ## View
 
 ### Define the view
