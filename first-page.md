@@ -75,3 +75,4 @@ var ContactView = Backbone.View.extend({
   }
 });
 ``` 
+All view has an [el](http://backbonejs.org/#View-el) element which contains all the DOM element of it. 
