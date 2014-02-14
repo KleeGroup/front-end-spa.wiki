@@ -9,8 +9,9 @@ A contact has the following attributes:
 - LastName
 - Email
 
+## Model
 
-## Define the model
+### Define the model
 A model has to extend an existing Backbone.Model which could be the default Backbone.Model.
 ```JavaScript
 var ContactModel = Backbone.Model.extend({
@@ -23,4 +24,16 @@ var ContactModel = Backbone.Model.extend({
     return this.get('firstName') + ' ' + this.get('lastName');
   }
 });
+```
+
+### Using the model
+Now that you have a model, you can try to create a model and play with it.
+```JavaScript
+var contact = new ContactModel({firstName: "Robert", lastName: "Dupont", email: "robert@dupont.com"});
+console.log(contact.get('firstName')); //Display: Robert
+console.log(contact.name()); // Display: Robert Dupont
+//Update the firstName and set its address (a new field)
+contact.set({firstName: "Roberto", address: "12 rue des fleurs 75000 Paris"});
+console.log(contact.get('firstName'), contact.get('address')); //Display: Roberto, 12 rue des fleurs 75000 Paris
+
 ```
