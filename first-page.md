@@ -48,7 +48,8 @@ Here our data would be :
 }
 ```
 ### Create a template
-A template has a *.hbs* extension.
+A template has a *.hbs* extension. Inside a template you can write plain HTML and when you need to access the value of the data passed inside the view you just have to type a **{{propertyName}}**.
+As an example: **{{firstName}}**.
 ```html
 <p> Mr {{firstName}}  {{lastName}} has the following email: {{email}}.</p>
 ```
