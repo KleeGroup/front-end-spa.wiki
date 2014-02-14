@@ -57,6 +57,7 @@ Which will display:
 ```html
 <p> Mr Robert  Dupont has the following email: robert@dupont.com.</p>
 ```
+A template will be _compiled_ as a JavaScript function by the [brunch](http://brunch.io/) tool.
 ## View
 
 ### Define the view
