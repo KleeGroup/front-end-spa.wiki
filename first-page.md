@@ -12,7 +12,7 @@ A contact has the following attributes:
 ## Model
 
 ### Define the model
-A model has to extend an existing Backbone.Model which could be the default Backbone.Model.
+A model has to extend an existing **Backbone.Model** which could be the default **Backbone.Model**.
 ```JavaScript
 var ContactModel = Backbone.Model.extend({
   default: {
