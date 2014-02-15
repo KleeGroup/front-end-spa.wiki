@@ -82,5 +82,6 @@ All view has an [el](http://backbonejs.org/#View-el) element which contains all 
 ```JavaScript
 var contact = new ContactModel({firstName: "Robert", lastName: "Dupont", email: "robert@dupont.com"});
 var contactView = new ContactView({model: contact});
-console.log(contactView.render().el); //Will display : <p> Mr Robert  Dupont has the following email: robert@dupont.com.</p>
+console.log(contactView.render().el);
+//Will display : <p> Mr Robert  Dupont has the following email: robert@dupont.com.</p>
 ```
