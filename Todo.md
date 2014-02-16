@@ -4,7 +4,7 @@ Ou
 https://github.com/backbone-paginator/backbone.paginator
 
 ## Validation
-Passer à une validation par promesse, voir le fichier mixin de Backbone.Validation.
+Passer à une validation par promesse, voir le fichier mixin de **Backbone.Validation**.
 ```JavaScript
 // Trigger validated events.
   // Need to defer this so the model is actually updated before
