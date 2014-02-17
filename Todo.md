@@ -14,3 +14,6 @@ Passer à une validation par promesse, voir le fichier mixin de **Backbone.Valid
     model._isValid ? resolve(model) : reject(result.invalidAttrs);
   });
 ```
+
+## Generator
+[Generate view](https://github.com/paulmillr/scaffolt)
