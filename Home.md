@@ -6,7 +6,7 @@ Welcome to the front-end-spa wiki!
 ## First steps
 - Understand [application structure](https://github.com/dtklee/front-end-spa/wiki/application-structure)
 - How to write your [first page](https://github.com/dtklee/front-end-spa/wiki/first-page)
-- What does [brunch]
+- What does [brunch](http://brunch.io)
 
 ## Domains
 - [Definition](https://github.com/dtklee/front-end-spa/wiki/Domains)
