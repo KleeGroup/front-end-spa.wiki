@@ -12,6 +12,7 @@ The number sould have.
 
 ### function
 ```
+//Define a function.
 function(propertyValue, options){
   return prop === true;
 }
