@@ -2,6 +2,7 @@
 ## url_helper.js
 In the __app/lib__ directory, there is a file __url_helper.js__, its role is to generate and parse urls calling the methods:
 ### generateUrl
+This function is use in order to build url from a tootname and a object you want to pass into the url as params.
 ```javascript
 var urlHelper = require('../lib/url_helper');
 var url = urlHelper.generateUrl('rootName', {param1: "nom", param2: "nom2"}); 
@@ -13,7 +14,6 @@ var url = urlHelper.generateUrl('rootName', {param1: "nom", param2: "nom2"});
 Allow the user to bind a model backbone to a html form, using ```data-name``` attribute. It uses data-* html5 attribute, to match model property.
 ### Backbone model
 ```javascript
-// Backbone model model
 module.exports = Backbone.Model.extend({
     defaults: {
     	id: undefined,
