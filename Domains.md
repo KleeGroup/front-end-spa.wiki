@@ -3,6 +3,9 @@ A domain has many attributes:
 - **type**: Javascript type _boolean_, _number_, _string_.
 - **validation**: An array of the validation attributes with the following types: _regex_, _number_, _string_, _function_
 
+### number
+
+
 ## Example
 ```JavaScript
 "DO_ENTIER": {
