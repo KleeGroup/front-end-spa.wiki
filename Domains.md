@@ -11,7 +11,11 @@ The number sould have.
 ### regex
 
 ### function
-
+```
+function(propertyValue, options){
+  return prop === true;
+}
+```
 ## Example
 ```JavaScript
 "DO_ENTIER": {
