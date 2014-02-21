@@ -9,7 +9,7 @@ The number sould have.
 ### string
 
 ### regex
-
+Define .
 ### function
 ```
 //Define a function.
