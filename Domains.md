@@ -15,9 +15,14 @@ The string validation will check that the property is a string.
 It takes the following options:
 - **minLength**: The minimum length options.
 - **maxLength**: The maximum length options.
-
 ### regex
-This validation will takes the regex define into the **value** field and apply the following to test if the property value match the _Regex_.
+This validation will takes the regex define into the **value** field and apply the following to test if the property value match the _Regex_: `regexValue.test(propertyValue)`
+
+Example of declaration: 
+```
+{"type":"regex", "value": /^[a-zA-Z0-9][a-zA-Z0-9-]{1,61}[a-zA-Z0-9]\.[a-zA-Z]{2,}$/ }
+```
+
 
 ### function
 ```
