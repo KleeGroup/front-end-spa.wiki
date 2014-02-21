@@ -17,7 +17,7 @@ It takes the following options:
 - **maxLength**: The maximum length options.
 
 ### regex
-Define .
+This validation will takes the regex define into the **value** field and apply the following to test if the property value match the _Regex_.
 
 ### function
 ```
