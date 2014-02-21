@@ -11,8 +11,16 @@
 "DO_DATE": {
   "type": "date",
   "validation": [{
-    "type": "name",
-    "value": "date"
+    "type": "date"
+  }]
+},
+"DO_LABEL_30": {
+  "type": "string",
+  "validation": [{
+    "type": "string",
+    "options": {
+      "maxLength": 30
+    } 
   }]
 },
 "DO_CUSTOM": {
