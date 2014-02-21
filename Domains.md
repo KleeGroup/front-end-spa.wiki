@@ -15,4 +15,13 @@
     "value": "date"
   }]
 },
+"DO_CUSTOM": {
+  "type": "date",
+  "validation": [{
+    "type": "function",
+    "value": function(propertyValue, options){
+      return prop === true;
+    }
+  }]
+},
 ```
