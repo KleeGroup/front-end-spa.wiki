@@ -15,3 +15,19 @@ Welcome to the front-end-spa wiki!
 We have built customs helpers in order to be able to use efficiently Backbone and add conventions on top of it.
 - Helpers documentation [here](https://github.com/dtklee/front-end-spa/wiki/Helpers-klee)
 - Helpers for handlebars template [here](https://github.com/dtklee/front-end-spa/wiki/View-helper)
+
+## Core function
+
+## Existing template (view and model)
+1. The search pattern
+- The search view
+- The search model
+- The results view
+- The results collection
+- The results templates
+
+2. The detail / edit pattern
+- The model
+- The readonly view
+- The edit / save view
+- How to write a template
