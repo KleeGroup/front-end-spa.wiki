@@ -3,7 +3,17 @@ A domain has many attributes:
 - **type**: Javascript type _boolean_, _number_, _string_.
 - **validation**: An array of the validation attributes with the following types: _regex_, _number_, _string_, _function_
 
-## The types
+## The validation
+### Object structure
+The validation has to have the following structure: 
+```
+{
+ 'type': 'validationType', //number, string, date, function, string, regex.
+ 'value': valiationValue, //Optional but when need it is the value of the validator
+ 'options': {'opt1': opt1Value, 'opt2': opt2Value} //Optional as its name says.
+}
+```
+
 ### number
 The number mean the property has to be a number, it will go through a `isNaN` function after a cast into a int value with the + operator.
 This validation takes the following options:
