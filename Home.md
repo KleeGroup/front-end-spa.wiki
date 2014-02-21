@@ -26,6 +26,7 @@ We have built customs helpers in order to be able to use efficiently Backbone an
 - The results view
 - The results collection
 - The results templates
+- Optionally: The single result view and model
 
 ### The detail / edit pattern
 - The model
