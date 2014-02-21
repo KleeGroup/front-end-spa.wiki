@@ -2,7 +2,7 @@
 ## url_helper.js
 In the app/lib directory, there is a file url_helper.js, its role is to generate and parse urls calling the methods:
 ### generateUrl
-```JavaScript
+```javascript
 var urlHelper = require('../lib/url_helper');
 var url = urlHelper.generateUrl('rootName', {param1: "nom", param2: "nom2"}); 
 //url = '#rootName/?param1=nom&param2=nom2'
@@ -12,7 +12,7 @@ var url = urlHelper.generateUrl('rootName', {param1: "nom", param2: "nom2"});
 ## form_helper.js
 Allow the user to bind a model backbone to a html form, using ```data-name``` attribute. It uses data-* html5 attribute, to match model property.
 ### Backbone model
-```JavaScript
+```javascript
 // Backbone model model
 module.exports = Backbone.Model.extend({
     defaults: {
@@ -25,18 +25,18 @@ module.exports = Backbone.Model.extend({
 ```
 
 ### Html form
-```
+```html
 <form>
   <input name="inputName" data-name="id"/>
 </form>
 ```
 ### Usage
 Require the helper when you need it:
-```JavaScript
+```javasctipt
 var formHelper = require('../lib/form_helper');
 ```
 In the view code, treating the sumbit event or a button event:
-```JavaScript
+```javascript
 //
 var data = {
   inputs: $('input', this.$el),
