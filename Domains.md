@@ -6,7 +6,9 @@ A domain has many attributes:
 ### number
 
 ### string
+
 ### regex
+
 ### function
 
 ## Example
