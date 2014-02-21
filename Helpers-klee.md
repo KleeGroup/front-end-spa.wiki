@@ -25,7 +25,7 @@ module.exports = Backbone.Model.extend({
 ```
 
 ### Html form
-This html form comes from a template which is a _Handlebars.js_ template.
+This html form comes from a template which is a _Handlebars.js_ template. The [View Helper]() with the **input_for** method automatically add the **data-name** attribute to the generated html input. The data-name is use to automatically bind the form on the Backbone model.
 ```html
 <form>
   <input name="inputName" data-name="id"/>
