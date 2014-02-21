@@ -25,6 +25,7 @@ module.exports = Backbone.Model.extend({
 ```
 
 ### Html form
+This html form comes from a template which is a _Handlebars.js_ template.
 ```html
 <form>
   <input name="inputName" data-name="id"/>
