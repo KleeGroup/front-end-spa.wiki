@@ -4,7 +4,7 @@ A domain has many attributes:
 - **validation**: An array of the validation attributes with the following types: _regex_, _number_, _string_, _function_
 
 ### number
-The number mean the property has to be a number, it will go through a `isNaN` function.
+The number mean the property has to be a number, it will go through a `isNaN` function after a cast into a int value with the + operator.
 This validation takes the following options:
 - **max**: The maximum value authorize
 - **min**: The minimum value authorize.
