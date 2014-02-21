@@ -13,9 +13,12 @@ This validation takes the following options:
 ### string
 The string validation will check that the property is a string.
 It takes the following options:
-- **minLength**: The minimum length options.
-- **maxLength**: The maximum length options.
-
+- **minLength**: The minimum length options, has to be an integer.
+- **maxLength**: The maximum length options, has to be an integer.
+Example of declaration: 
+```:javascript
+{"type":"string", "options": {"minLength": 1, "maxLength": 30}}
+```
 ### regex
 This validation will takes the regex define into the **value** field and apply the following to test if the property value match the _Regex_: `regexValue.test(propertyValue)`.
 Note that regex takes no options.
