@@ -4,7 +4,8 @@ A domain has many attributes:
 - **validation**: An array of the validation attributes with the following types: _regex_, _number_, _string_, _function_
 Example:
 ```json
-"DO_LABEL_30": {
+{
+ "DO_LABEL_30": {
   "type": "string",
   "validation": [{
     "type": "string",
@@ -12,12 +13,13 @@ Example:
       "maxLength": 30
     } 
   }]
+}
 ```
 
 ## The validation
 ### Object structure
 The validation has to have the following structure: 
-```:JavaScript
+```javascript
 {
  'type': 'validationType', //number, string, date, function, string, regex.
  'value': valiationValue, //Optional but when need it is the value of the validator
@@ -37,7 +39,7 @@ It takes the following options:
 - **minLength**: The minimum length options, has to be an integer.
 - **maxLength**: The maximum length options, has to be an integer.
 Example of declaration: 
-```:javascript
+```json
 {"type":"string", "options": {"minLength": 1, "maxLength": 30}}
 ```
 ### regex
@@ -45,20 +47,20 @@ This validation will takes the regex define into the **value** field and apply t
 Note that regex takes no options.
 
 Example of declaration: 
-```:javascript
+```json
 {"type":"regex", "value": /^[a-zA-Z0-9][a-zA-Z0-9-]{1,61}[a-zA-Z0-9]\.[a-zA-Z]{2,}$/ }
 ```
 
 
 ### function
-```:javascript
+```javascript
 //Define a function.
 function(propertyValue, options){
   return prop === true;
 }
 ```
 ## Example
-```JavaScript
+```json
 "DO_ENTIER": {
   "type": "number",
   "validation": [{
