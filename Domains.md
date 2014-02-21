@@ -19,13 +19,13 @@ It takes the following options:
 This validation will takes the regex define into the **value** field and apply the following to test if the property value match the _Regex_: `regexValue.test(propertyValue)`
 
 Example of declaration: 
-```
+```:javascript
 {"type":"regex", "value": /^[a-zA-Z0-9][a-zA-Z0-9-]{1,61}[a-zA-Z0-9]\.[a-zA-Z]{2,}$/ }
 ```
 
 
 ### function
-```
+```:javascript
 //Define a function.
 function(propertyValue, options){
   return prop === true;
