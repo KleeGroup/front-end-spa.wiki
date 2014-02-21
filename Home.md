@@ -19,14 +19,15 @@ We have built customs helpers in order to be able to use efficiently Backbone an
 ## Core function
 
 ## Existing template (view and model)
-1. The search pattern
+
+### The search pattern
 - The search view
 - The search model
 - The results view
 - The results collection
 - The results templates
 
-2. The detail / edit pattern
+### The detail / edit pattern
 - The model
 - The readonly view
 - The edit / save view
