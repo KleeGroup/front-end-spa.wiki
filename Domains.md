@@ -8,10 +8,16 @@ The number mean the property has to be a number, it will go through a `isNaN` fu
 This validation takes the following options:
 - **max**: The maximum value authorize
 - **min**: The minimum value authorize.
+
 ### string
+The string validation will check that the property is a string.
+It takes the following options:
+- **minLength**: The minimum length options.
+- **maxLength**: The maximum length options.
 
 ### regex
 Define .
+
 ### function
 ```
 //Define a function.
