@@ -1,6 +1,6 @@
 # Chargement des helpers klee
 ## url_helper.js
-In the app/lib directory, there is a file url_helper.js, its role is to generate and parse urls calling the methods:
+In the _app/lib_ directory, there is a file _url_helper.js_, its role is to generate and parse urls calling the methods:
 ### generateUrl
 ```javascript
 var urlHelper = require('../lib/url_helper');
