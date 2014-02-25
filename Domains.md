@@ -23,7 +23,7 @@ The validation has to have the following structure:
 {
  'type': 'validationType', //number, string, date, function, string, regex.
  'value': valiationValue, //Optional but when need it is the value of the validator
- 'options': {'opt1': opt1Value, 'opt2': opt2Value} //Optional as its name says.
+ 'options': {'opt1': opt1Value, 'opt2': opt2Value, label: "property.name"} //Optional as its name says.
 }
 ```
 ### number
