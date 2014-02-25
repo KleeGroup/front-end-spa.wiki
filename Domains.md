@@ -26,13 +26,14 @@ The validation has to have the following structure:
  'options': {'opt1': opt1Value, 'opt2': opt2Value} //Optional as its name says.
 }
 ```
-
 ### number
 The number mean the property has to be a number, it will go through a `isNaN` function after a cast into a int value with the + operator.
 This validation takes the following options:
 - **max**: The maximum value authorize
 - **min**: The minimum value authorize.
-
+```javascript
+{"type":"number", "options": {"min": 1, "max": 30}}
+```
 ### string
 The string validation will check that the property is a string.
 It takes the following options:
