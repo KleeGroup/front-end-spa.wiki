@@ -5,7 +5,7 @@
 - Install [Sublime Text](http://www.sublimetext.com/2), and install [Package Control](https://sublime.wbond.net/installation#st2), and then the following list of plugins:
  _AdvancedNewFile_,_Alignment_,_Coffee Formatter_,_CoffeeScript_,_Emmet_,_Git_,_Handlebars_,_HTML Snippets_,_Http Requester_,_Jade_,_JsFormat_,_LoremIpsum_,_Package Control_,_Stylus_,_SublimeLinter_,_Tomorrow Color Schemes_
 - Install [node js](http://nodejs.org/)
-- Install [Node Tools for Visual Studio](https://nodejstools.codeplex.com/)
+- Install [Node Tools for Visual Studio](https://nodejstools.codeplex.com/) if you use VisualStudio
 - Install [Python](http://www.python.org/download/releases/2.7.6/) and add it into the PATH.
 - Install [brunch](http://brunch.io/)```npm install -g brunch```
 - Install [bower](http://bower.io/) ```npm install -g bower```
