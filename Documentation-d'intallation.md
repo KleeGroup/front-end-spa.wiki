@@ -7,6 +7,7 @@
 - Install [node js](http://nodejs.org/)
 - Install [Node Tools for Visual Studio](https://nodejstools.codeplex.com/) if you use VisualStudio
 - Install [Chutzpah Test Adapter for the Test Explorer](http://visualstudiogallery.msdn.microsoft.com/f8741f04-bae4-4900-81c7-7c9bfb9ed1fe) if you use VisualStudio
+- Install [Web essentials](http://vswebessentials.com/) in order to have linting.
 - Install [Python](http://www.python.org/download/releases/2.7.6/) and add it into the PATH.
 - Install [brunch](http://brunch.io/)```npm install -g brunch```
 - Install [bower](http://bower.io/) ```npm install -g bower```
