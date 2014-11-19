@@ -2,7 +2,7 @@
 ## url_helper.js
 In the __app/lib__ directory, there is a file __url_helper.js__, its role is to generate and parse urls calling the methods:
 ### generateUrl
-This function is use in order to build url from a tootname and a object you want to pass into the url as params.
+This function is use in order to build url from a rootname and a object you want to pass into the url as params.
 ```javascript
 var urlHelper = require('../lib/url_helper');
 var url = urlHelper.generateUrl('rootName', {param1: "nom", param2: "nom2"}); 
