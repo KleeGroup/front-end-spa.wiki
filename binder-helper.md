@@ -8,7 +8,7 @@ The process is as follows:
 
 In order to be called a binder muse be registered under a name. Just call the method 
 ```javascript
-Focus.binderHelper.register(name, {value: function transformName(val, options){ return val;}})
+Focus.binderHelper.register({name:transformName,fn: function transformName(val, options){ return val;}})
 ```
 . The function must take the value as argument and is able to transfrom it.
 
@@ -24,3 +24,6 @@ The in the domain you can add a reference to the binder:
 ```
 
 The it will be automatically called if your html has the attribute `data-binder` which should be automatic with the **view_helper**.
+```html
+  <input name="nom" data-name="nom" data-binder="transformName"/>
+```
